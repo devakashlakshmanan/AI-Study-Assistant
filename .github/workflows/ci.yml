@@ -76,7 +76,6 @@ jobs:
         run: npm ci
 
       - name: Deploy client to Vercel production
-        working-directory: client
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
