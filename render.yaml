@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: ai-study-assistant-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: false
+    envVars:
+      - key: NODE_VERSION
+        value: '25'
+      - key: PORT
+        value: '5000'
+      - key: FRONTEND_URL
+        sync: false
+      - key: MONGO_URI
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: PINECONE_API_KEY
+        sync: false
+      - key: PINECONE_INDEX
+        sync: false
+      - key: PINECONE_NAMESPACE
+        value: demo-workspace
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: AI_RATE_LIMIT_MAX
+        value: '10'
+      - key: AI_RATE_LIMIT_WINDOW_SECONDS
+        value: '60'
