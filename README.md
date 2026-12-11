@@ -64,3 +64,8 @@ Push-Location client; npm run build; Pop-Location
 - **Render (Backend)**: Native Node runtime, Root Directory `server`, Build Command `npm ci`, Start Command `npm start`, Health Check Path `/api/health`. Set `FRONTEND_URL` to your Vercel URL and configure `MONGO_URI`, `REDIS_URL`, `PINECONE_*`, and `GROQ_*` in Render environment variables.
 - **Vercel (Frontend)**: Root Directory `client`, Output Directory `dist`, `VITE_API_BASE_URL` pointing to `https://<your-render-service>.onrender.com/api`.
 - **GitHub Actions**: Production deployments only run on pushes to `main` after the `verify` job (`npm ci`, `npm test`, `npm run build`) succeeds. Disable platform auto-deploy-on-push so GitHub Actions is the single production trigger.
+
+## Live URLs
+- **Frontend (Vercel)**: https://ai-study-assistant-six-liard.vercel.app/
+- **Backend API (Render)**: https://ai-study-assistant-h8nr.onrender.com/
+- **Backend Health Check**: https://ai-study-assistant-h8nr.onrender.com/api/health
