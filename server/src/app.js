@@ -7,7 +7,7 @@ const { notFoundHandler, errorHandler } = require('./middleware/errorHandler');
 function buildCorsOptions(frontendUrl) {
   const allowedOrigins = String(frontendUrl || '')
     .split(',')
-    .map((origin) => origin.trim())
+    .map((origin) => origin.trim().replace(/\/+$/, ''))
     .filter(Boolean);
 
   return {
