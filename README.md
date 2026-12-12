@@ -1,4 +1,4 @@
-# AI Study Assistant (Shared Demo Workspace)
+# AI Study Assistant 
 
 A MERN + RAG study assistant where students upload or type study notes, ask questions grounded in those notes with clickable page/section citations, take 5-question quizzes or manual quizzes, fix weak spots via source passage review and fresh follow-up questions, and track original and follow-up scores separately.
 
